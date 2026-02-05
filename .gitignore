@@ -1,0 +1,13 @@
+# ambientes
+.venv/
+__pycache__/
+*.pyc
+
+# dados e saídas
+data/
+results/
+logs/
+
+# sistema
+.DS_Store
+Thumbs.db
